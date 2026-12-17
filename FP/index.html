@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111719">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <meta
+      name="description"
+      content="Principled Software Solutions helps organizations build software, modernize systems, and make sound technical decisions with practical, principled guidance."
+    >
+    <title>Principled Software Solutions | The Jack of All Technical Trades</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <p class="js-notice" id="js-notice">This site works best with JavaScript turned on.</p>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand view-link-home" href="#home" aria-label="Principled Software Solutions home">
+          <span class="brand-mark" id="brand-mark-header" aria-hidden="true">PSS</span>
+          <span class="brand-name">Principled <span>Software Solutions</span></span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="primary-navigation" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+          <a class="view-link-home" href="#home">Home</a>
+          <a class="view-link-case-study" href="#do-it-best">Case Study</a>
+          <a class="view-link-article" href="#homeschooling-web-design">Article</a>
+          <a class="nav-contact view-link-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <!-- ===================================================== -->
+      <!-- Home                                                  -->
+      <!-- ===================================================== -->
+      <div class="view" id="home">
+        <section class="hero section-shell" id="top" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> <span id="greeting">Welcome</span></p>
+            <h1 id="hero-title">Meet the <em>Jack of All Technical Trades.</em></h1>
+            <p class="hero-trades" id="hero-trades"></p>
+            <p class="hero-intro">
+              At Principled Software Solutions, I help you make sense of complex technical challenges
+              and see the job through. From a new product to enterprise modernization, I bring
+              practical judgment, experience, and the right people together to meet your needs.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary view-link-contact" href="#contact">
+                Tell me what you're working on <span aria-hidden="true">↗</span>
+              </a>
+              <a class="text-link" href="#case-studies">Explore selected case studies <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-note">
+              <span class="note-rule" aria-hidden="true"></span>
+              <p>A technical partner that is ready to learn and scale to whatever your needs require.</p>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <figure class="hero-portrait">
+              <img
+                src="images/matthew-hunt.jpg"
+                alt="Matthew Hunt, founder of Principled Software Solutions"
+                fetchpriority="high"
+                width="2400"
+                height="3000"
+              >
+              <figcaption>
+                <span>Owner</span>
+                <strong>Matthew Hunt</strong>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="client-strip" aria-label="Selected clients">
+          <div class="section-shell client-strip-inner">
+            <p>Trusted by clients both big and small.</p>
+            <div class="client-logos">
+              <a class="client-logo-dib" href="https://www.doitbest.com/" target="_blank" rel="noopener noreferrer">
+                <img src="images/doitbest-team/do-it-best-logo.png" alt="Do it Best" width="150" height="139">
+              </a>
+              <a class="client-logo-map" href="https://www.mapauthority.com/" target="_blank" rel="noopener noreferrer">
+                <img src="images/mapauthority/logo-white.svg" alt="MapAuthority" width="750" height="108">
+              </a>
+              <a class="client-logo-hsc" href="https://homeschoolconnections.com/" target="_blank" rel="noopener noreferrer">
+                <img src="images/homeschool-connections-logo.png" alt="Homeschool Connections" width="786" height="134">
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-studies-section section-shell section-space" id="case-studies" aria-labelledby="case-studies-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-dot"></span> Case Studies</p>
+              <h2 id="case-studies-title">Different problems.<br><em>One principled approach.</em></h2>
+            </div>
+            <p class="section-intro">
+              See the principles put into practice. These case studies span enterprise modernization,
+              a product built from the ground up, and technical discovery.
+            </p>
+          </div>
+
+          <div class="case-studies-grid">
+            <a class="case-study-card case-study-card-featured view-link-case-study" href="#do-it-best" aria-label="Do it Best mainframe modernization case study">
+              <div class="card-topline">
+                <span class="card-number">01</span>
+                <span class="card-type">Enterprise modernization</span>
+              </div>
+              <div class="card-content">
+                <p class="card-client">Do it Best</p>
+                <h3>Modernize critical systems without losing sight of what they do.</h3>
+                <p>
+                  An initiative spanning multiple projects to move enterprise processes from the mainframe
+                  to cloud services and distributed systems. Parallel testing helped preserve expected behavior
+                  as the underlying technology changed.
+                </p>
+                <p class="card-highlight" id="dib-highlight"></p>
+                <span class="text-link case-study-link">
+                  Explore the case study <span aria-hidden="true">↗</span>
+                </span>
+                <div class="card-tags">
+                  <span>Cloud architecture</span><span>Data integration</span><span>Parallel testing</span>
+                </div>
+              </div>
+            </a>
+
+            <a class="case-study-card case-study-card-map" href="https://principledsoftware.net/case-studies/mapauthority.html" target="_blank" rel="noopener noreferrer" aria-label="MapAuthority product development case study">
+              <div class="card-topline">
+                <span class="card-number">02</span>
+                <span class="card-type">Product development</span>
+              </div>
+              <div class="card-content">
+                <p class="card-client">MapAuthority</p>
+                <h3>A new product built from the ground up.</h3>
+                <p>
+                  Matthew built the application and cloud infrastructure as the sole developer,
+                  supporting Amazon price monitoring and enforcement. The partnership continues
+                  through ongoing support and maintenance.
+                </p>
+                <span class="text-link case-study-link">
+                  Explore the case study <span aria-hidden="true">↗</span>
+                </span>
+                <div class="card-tags">
+                  <span>Web application</span><span>Cloud architecture</span><span>Amazon</span>
+                </div>
+              </div>
+              <img class="card-decoration" src="images/mapauthority/logo-white.svg" alt="" aria-hidden="true" width="750" height="108">
+            </a>
+
+            <a class="case-study-card case-study-card-education" href="https://principledsoftware.net/case-studies/more-case-studies.html#caravel-review" target="_blank" rel="noopener noreferrer" aria-label="Homeschool Connections Caravel technical review case study">
+              <div class="card-topline">
+                <span class="card-number">03</span>
+                <span class="card-type">Technical discovery</span>
+              </div>
+              <div class="card-content">
+                <p class="card-client">Homeschool Connections</p>
+                <h3>Understand the platform before recommending what comes next.</h3>
+                <p>
+                  Matthew reviewed the Caravel learning platform's codebase line by line,
+                  building the technical understanding needed to make grounded recommendations
+                  for its future development.
+                </p>
+                <span class="text-link case-study-link">
+                  Explore the case study <span aria-hidden="true">↗</span>
+                </span>
+                <div class="card-tags">
+                  <span>Code review</span><span>Discovery</span><span>Guidance</span>
+                </div>
+              </div>
+              <img class="card-decoration" src="images/homeschool-connections-logo.png" alt="" aria-hidden="true" width="786" height="134">
+            </a>
+          </div>
+          <div class="case-studies-more">
+            <a class="button button-secondary" href="https://principledsoftware.net/case-studies/more-case-studies.html" target="_blank" rel="noopener noreferrer">
+              See more case studies <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </section>
+
+        <section class="capabilities-section" id="capabilities" aria-labelledby="capabilities-title">
+          <div class="section-shell capabilities-inner">
+            <div class="capabilities-copy">
+              <p class="eyebrow"><span class="eyebrow-dot"></span> Technologically agnostic by design</p>
+              <h2 id="capabilities-title">Follow the problem<br>to <em>the right solution.</em></h2>
+              <p>
+                Build a new product, modernize an enterprise system, or understand what you already have.
+                PSS connects practical technical work with the people and business needs
+                behind it. Explore a case study behind each capability.
+              </p>
+              <a class="text-link view-link-contact" href="#contact">
+                Start a conversation <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <div class="capability-list">
+              <a class="view-link-case-study" href="#do-it-best">
+                <span class="capability-number" aria-hidden="true">01</span>
+                <span class="capability-title">Modernization, data &amp; integrations</span>
+                <span class="capability-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a href="https://principledsoftware.net/case-studies/mapauthority.html" target="_blank" rel="noopener noreferrer">
+                <span class="capability-number" aria-hidden="true">02</span>
+                <span class="capability-title">Cloud architecture &amp; ongoing operations</span>
+                <span class="capability-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a href="https://principledsoftware.net/case-studies/mapauthority.html" target="_blank" rel="noopener noreferrer">
+                <span class="capability-number" aria-hidden="true">03</span>
+                <span class="capability-title">Custom software &amp; internal tools</span>
+                <span class="capability-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a href="https://principledsoftware.net/case-studies/more-case-studies.html#caravel-review" target="_blank" rel="noopener noreferrer">
+                <span class="capability-number" aria-hidden="true">04</span>
+                <span class="capability-title">Technical discovery &amp; recommendations</span>
+                <span class="capability-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a href="https://principledsoftware.net/case-studies/more-case-studies.html#fire-district" target="_blank" rel="noopener noreferrer">
+                <span class="capability-number" aria-hidden="true">05</span>
+                <span class="capability-title">Equipment selection &amp; technical support</span>
+                <span class="capability-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a href="https://principledsoftware.net/case-studies/more-case-studies.html#hsc-teaching" target="_blank" rel="noopener noreferrer">
+                <span class="capability-number" aria-hidden="true">06</span>
+                <span class="capability-title">Technical education &amp; communication</span>
+                <span class="capability-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="about-section" id="about" aria-labelledby="about-title">
+          <div class="section-shell about-inner">
+            <div class="about-copy">
+              <p class="eyebrow"><span class="eyebrow-dot"></span> About me</p>
+              <h2 id="about-title">Curious enough to learn.<br><em>Responsible enough to deliver.</em></h2>
+              <p>
+                Matthew founded Principled Software Solutions in 2021. He holds a bachelor's degree
+                in computer science from Purdue University Fort Wayne. His experience spans software
+                development, cloud architecture, data integration, hardware, and technical education.
+              </p>
+              <p class="about-stat" id="years-in-business"></p>
+              <p>
+                The "Jack of All Technical Trades" idea is not about knowing everything already.
+                It is about listening closely, learning quickly, and bringing the right pieces and people together.
+              </p>
+              <div class="about-principles">
+                <h3>Principled by Conviction</h3>
+                <p>
+                  PSS is guided by orthodox Catholic principles. In practice, that means honest counsel,
+                  respect for the people technology serves, and careful stewardship of each client's
+                  time, resources, and trust.
+                </p>
+              </div>
+              <a class="button button-outline view-link-contact" href="#contact">
+                Work with Matthew <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="articles-section" id="articles" aria-labelledby="articles-title">
+          <div class="section-shell">
+            <div class="articles-heading">
+              <div>
+                <p class="eyebrow"><span class="eyebrow-dot"></span> Notes from Matt's desk</p>
+                <h2 id="articles-title">Practical perspectives<br>on <em>technology.</em></h2>
+              </div>
+            </div>
+            <div class="article-carousel" role="region" aria-label="Recent articles">
+              <div class="article-track" id="article-track" tabindex="0">
+
+                <article class="blog-card">
+                  <a class="blog-card-link view-link-article" href="#homeschooling-web-design">
+                    <div class="blog-card-meta">
+                      <span>Computer science</span>
+                      <time datetime="2025-07-30">July 30, 2025</time>
+                    </div>
+                    <h3>Homeschooling Web Design: No Experience Needed</h3>
+                    <p class="blog-card-subtitle">Website Development: The Perfect Introduction to Technology</p>
+                    <p class="blog-card-summary">
+                      Remember, not so long ago, when you had to install software for everything?
+                      QuickBooks came in a box with a CD. Microsoft Word required installation.
+                      Banking meant driving to the bank.
+                    </p>
+                    <span class="blog-card-read">Read article <span aria-hidden="true">↗</span></span>
+                  </a>
+                </article>
+
+                <article class="blog-card">
+                  <a class="blog-card-link" href="https://principledsoftware.net/blog/homeschool-computer-science.html" target="_blank" rel="noopener noreferrer">
+                    <div class="blog-card-meta">
+                      <span>Computer science</span>
+                      <time datetime="2026-04-10">April 10, 2026</time>
+                    </div>
+                    <h3>Should Homeschool Students Learn Programming? The Job Market Explained</h3>
+                    <p class="blog-card-subtitle">Computer Science: How to Thrive in a High-Unemployment Field</p>
+                    <p class="blog-card-summary">
+                      When I graduated with a Computer Science degree in 2019, I landed my first job
+                      at the very first place I interviewed.
+                    </p>
+                    <span class="blog-card-read">Read article <span aria-hidden="true">↗</span></span>
+                  </a>
+                </article>
+
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="contact-section section-shell" id="home-contact" aria-labelledby="home-contact-title">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> The first step is simple</p>
+          <div class="contact-main">
+            <h2 id="home-contact-title">A good partnership starts<br><em>with a conversation.</em></h2>
+            <div class="contact-action">
+              <p>Bring the question, the constraint, or the half-formed idea. We can start there.</p>
+              <a class="button button-primary view-link-contact" href="#contact">
+                Contact Matthew <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ===================================================== -->
+      <!-- Case Study: Do it Best                                -->
+      <!-- ===================================================== -->
+      <div class="view" id="do-it-best">
+        <section class="case-hero case-hero-dib" aria-labelledby="case-title">
+          <div class="case-hero-inner section-shell">
+            <a class="article-back-link view-link-home" href="#case-studies"><span aria-hidden="true">←</span> Selected case studies</a>
+            <div class="case-hero-grid">
+              <div class="case-hero-copy">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> <span id="case-eyebrow">Do it Best · Mainframe modernization</span></p>
+                <h1 id="case-title">Four projects.<br><em>One mission: turn off the mainframe.</em></h1>
+                <p class="case-period"><time datetime="2025-10">October 2025</time> to <time datetime="2026-09">September 2026</time></p>
+                <p class="case-hero-lead">
+                  Do it Best set out to retire mainframe processes across core business
+                  systems. Matthew Hunt led the Principled Software Solutions effort, coordinating
+                  four subcontracted developers and connecting software delivery with
+                  Do it Best's business and technical teams.
+                </p>
+                <p class="case-hero-note">
+                  The result: reliable modernized services, high stakeholder satisfaction, and delivery before
+                  the initiative's October 2026 deadline.
+                </p>
+                <p class="case-status" id="mainframe-status"></p>
+              </div>
+              <aside class="case-result-card" aria-label="Initiative result">
+                <span class="case-result-label">Final stakeholder satisfaction review</span>
+                <strong id="case-satisfaction">10<span>/10</span></strong>
+                <p>Do it Best rated its overall satisfaction with the initiative 10 out of 10.</p>
+                <span class="case-result-foot" id="case-result-foot">Delivered on budget and on schedule</span>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-metrics section-shell" aria-label="Project delivery results">
+          <article class="case-metric" id="metric-pos"></article>
+          <article class="case-metric" id="metric-tickets"></article>
+          <article class="case-metric" id="metric-budget"></article>
+        </section>
+        <p class="section-shell case-metrics-note" id="metric-range"></p>
+
+        <section class="section-shell case-scorecard" aria-labelledby="scorecard-title">
+          <p class="eyebrow" id="scorecard-title"><span class="eyebrow-dot"></span> Delivery scorecard</p>
+          <ul class="scorecard" id="scorecard"></ul>
+        </section>
+
+        <section class="case-story" aria-labelledby="story-title">
+          <div class="section-shell">
+            <div class="case-story-heading">
+              <p class="eyebrow"><span class="eyebrow-dot"></span> From origin to outcome</p>
+              <h2 id="story-title">Modernize with three teams.<br><em>Keep the business moving.</em></h2>
+              <p>
+                Across four related projects, Matthew connected Do it Best's business and technical
+                teams with Counterpart's developers. Follow the initiative from its start on
+                October 29, 2025, through project completion and the mainframe shutdown on September 30, 2026.
+              </p>
+              <p class="case-project-list" id="project-list"></p>
+            </div>
+
+            <section class="initiative-team" aria-label="Teams behind the work">
+              <div class="team-diagram" role="group" aria-label="Matthew Hunt connects Do it Best and Counterpart">
+                <section class="team-card team-bridge" aria-labelledby="team-bridge-title">
+                  <div class="team-portrait">
+                    <img
+                      src="images/doitbest-team/matthew-hunt-team.png"
+                      alt="Matthew Hunt, owner of Principled Software Solutions"
+                      width="126"
+                      height="157"
+                      loading="lazy"
+                    >
+                  </div>
+                  <p class="team-card-kicker">Principled Software Solutions</p>
+                  <h4 id="team-bridge-title">Matthew Hunt</h4>
+                  <p class="team-role-highlight">Initiative lead · the bridge</p>
+                  <p class="team-card-summary">
+                    Connecting Do it Best's business and technical needs with Counterpart's software delivery.
+                  </p>
+                </section>
+
+                <svg class="team-network-link team-link-client" viewBox="0 0 100 14.5" preserveAspectRatio="none" aria-hidden="true">
+                  <defs>
+                    <marker id="client-link-arrow" viewBox="0 0 2.5 2.5" refX="1.25" refY="1.25" markerWidth="2.5" markerHeight="2.5" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+                      <path d="M 0 0 L 2.5 1.25 L 0 2.5 z"></path>
+                    </marker>
+                  </defs>
+                  <line x1="68" y1="1.2" x2="50" y2="13.3" marker-start="url(#client-link-arrow)" marker-end="url(#client-link-arrow)"></line>
+                </svg>
+
+                <div class="team-organizations">
+                  <section class="team-card team-client" aria-labelledby="team-client-title">
+                    <div class="team-card-heading team-client-heading">
+                      <img
+                        class="client-logo"
+                        src="images/doitbest-team/do-it-best-logo.png"
+                        alt="Do it Best logo"
+                        width="150"
+                        height="139"
+                      >
+                      <p id="team-client-title">Client</p>
+                    </div>
+                    <ul class="client-roles counterpart-developers client-role-core">
+                      <li>
+                        <img src="images/doitbest-team/client-role-avatar.png" alt="" width="612" height="612" loading="lazy">
+                        <span><strong>Project supervisor</strong></span>
+                      </li>
+                      <li>
+                        <img src="images/doitbest-team/client-role-avatar.png" alt="" width="612" height="612" loading="lazy">
+                        <span><strong>Mainframe developer</strong></span>
+                      </li>
+                      <li>
+                        <img src="images/doitbest-team/client-role-avatar.png" alt="" width="612" height="612" loading="lazy">
+                        <span><strong>Integration specialist</strong></span>
+                      </li>
+                      <li>
+                        <img src="images/doitbest-team/client-role-avatar.png" alt="" width="612" height="612" loading="lazy">
+                        <span><strong>Development teams</strong></span>
+                      </li>
+                    </ul>
+                    <ul class="client-roles counterpart-support client-role-support">
+                      <li>
+                        <img src="images/doitbest-team/client-role-avatar.png" alt="" width="612" height="612" loading="lazy">
+                        <span><strong>Systems engineers</strong></span>
+                      </li>
+                      <li>
+                        <img src="images/doitbest-team/client-role-avatar.png" alt="" width="612" height="612" loading="lazy">
+                        <span><strong>Database administrator</strong></span>
+                      </li>
+                      <li>
+                        <img src="images/doitbest-team/client-role-avatar.png" alt="" width="612" height="612" loading="lazy">
+                        <span><strong>Business stakeholders</strong></span>
+                      </li>
+                    </ul>
+                  </section>
+
+                  <svg class="team-network-link team-link-partner" viewBox="0 0 100 14.5" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                      <marker id="partner-link-arrow" viewBox="0 0 2.5 2.5" refX="1.25" refY="1.25" markerWidth="2.5" markerHeight="2.5" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+                        <path d="M 0 0 L 2.5 1.25 L 0 2.5 z"></path>
+                      </marker>
+                    </defs>
+                    <line x1="32" y1="1.2" x2="50" y2="13.3" marker-start="url(#partner-link-arrow)" marker-end="url(#partner-link-arrow)"></line>
+                  </svg>
+
+                  <section class="team-card team-partner" aria-labelledby="team-partner-title">
+                    <div class="team-card-heading team-partner-heading">
+                      <img
+                        class="counterpart-logo"
+                        src="images/doitbest-team/counterpart-logo.svg"
+                        alt="Counterpart logo"
+                        width="729"
+                        height="123"
+                      >
+                      <p id="team-partner-title">Software delivery team</p>
+                    </div>
+                    <ul class="counterpart-developers">
+                      <li>
+                        <img src="images/doitbest-team/steve-finn.webp" alt="Steve Finn" width="520" height="780" loading="lazy">
+                        <span><strong>Steve Finn</strong><small>Project 1 developer</small></span>
+                      </li>
+                      <li>
+                        <img src="images/doitbest-team/ian-barthel.webp" alt="Ian Barthel" width="520" height="780" loading="lazy">
+                        <span><strong>Ian Barthel</strong><small>Project 2 developer</small></span>
+                      </li>
+                      <li>
+                        <img src="images/doitbest-team/scott-stevens.webp" alt="Scott Stevens" width="520" height="780" loading="lazy">
+                        <span><strong>Scott Stevens</strong><small>Project 3 developer</small></span>
+                      </li>
+                      <li>
+                        <img src="images/doitbest-team/zach-cronin.webp" alt="Zach Cronin" width="520" height="780" loading="lazy">
+                        <span><strong>Zach Cronin</strong><small>Project 4 developer</small></span>
+                      </li>
+                    </ul>
+                    <ul class="counterpart-support">
+                      <li>
+                        <img src="images/doitbest-team/tyler-smith.webp" alt="" width="520" height="780" loading="lazy">
+                        <span><strong>Tyler Smith</strong><small>QA and project management</small></span>
+                      </li>
+                      <li>
+                        <img src="images/doitbest-team/arianna-cruz.webp" alt="" width="520" height="728" loading="lazy">
+                        <span><strong>Arianna Cruz</strong><small>Meeting coordinator</small></span>
+                      </li>
+                      <li>
+                        <img src="images/doitbest-team/jasmine-labayog.webp" alt="" width="520" height="780" loading="lazy">
+                        <span><strong>Jasmine Labayog</strong><small>UI/UX design</small></span>
+                      </li>
+                    </ul>
+                  </section>
+                </div>
+              </div>
+              <p class="team-image-credit">
+                Organization logos and Counterpart team photos are from their public sites:
+                <a href="https://www.doitbest.com/global/about-us/" target="_blank" rel="noopener noreferrer">Do it Best</a> and
+                <a href="https://www.counterpart.biz/about/" target="_blank" rel="noopener noreferrer">Counterpart About page</a>.
+              </p>
+            </section>
+
+            <section class="case-approach case-approach-inline" aria-labelledby="approach-title">
+              <p class="eyebrow"><span class="eyebrow-dot"></span> Leadership and delivery</p>
+              <div class="case-approach-copy">
+                <h2 id="approach-title">Make progress visible.<br><em>Make quality repeatable.</em></h2>
+                <p>
+                  Matthew led delivery across all four projects, coordinating the developers
+                  with Do it Best's teams. Regular status updates, timely escalation, and clear
+                  ownership kept progress visible and helped teams respond when individual
+                  milestones fell behind.
+                </p>
+              </div>
+              <div class="case-practices">
+                <article>
+                  <span>01</span>
+                  <div>
+                    <h3>Prove behavior before rollout</h3>
+                    <p>
+                      Parallel testing compared new system output with mainframe files,
+                      revealing differences early so the team could resolve them before rollout.
+                    </p>
+                  </div>
+                </article>
+                <article>
+                  <span>02</span>
+                  <div>
+                    <h3>Make quality part of delivery</h3>
+                    <p>
+                      Code reviews, performance testing, and detailed support documentation backed each
+                      release. All four projects had zero critical rollbacks.
+                      Project 2 also had no emergency deployments.
+                    </p>
+                  </div>
+                </article>
+                <article>
+                  <span>03</span>
+                  <div>
+                    <h3>Work as one team</h3>
+                    <p>Regular communication across PSS, Counterpart, and Do it Best kept
+                      business needs, technical decisions, and delivery priorities aligned.</p>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <div class="initiative-timeline">
+              <article class="timeline-entry">
+                <div class="timeline-marker" aria-hidden="true">START</div>
+                <div class="timeline-content">
+                  <p class="timeline-kicker">Initiative start</p>
+                  <p class="timeline-date"><time datetime="2025-10-29">October 29, 2025</time></p>
+                  <h3>Retire mainframe processes without losing trusted business behavior.</h3>
+                  <p>
+                    The initiative had to modernize several interconnected systems while
+                    protecting the services and data that Do it Best's teams and members relied on.
+                  </p>
+                </div>
+              </article>
+
+              <div id="project-timeline"></div>
+
+              <article class="timeline-entry">
+                <div class="timeline-marker timeline-marker-hidden" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <p class="timeline-kicker">Initiative complete</p>
+                  <p class="timeline-date"><time datetime="2026-09-02">September 2, 2026</time></p>
+                  <h3>All four projects delivered before the October 2026 deadline.</h3>
+                  <p>
+                    The team replaced the mainframe processes in scope across all four projects.
+                    Do it Best rated its overall satisfaction with the initiative 10 out of 10.
+                  </p>
+                </div>
+              </article>
+
+              <article class="timeline-entry timeline-origin">
+                <div class="timeline-marker" aria-hidden="true">END</div>
+                <div class="timeline-content">
+                  <p class="timeline-kicker">Mainframe shutdown</p>
+                  <p class="timeline-date"><time datetime="2026-09-30">September 30, 2026</time></p>
+                  <h3>Do it Best powered down the mainframe.</h3>
+                  <p>
+                    The shutdown marked the end of the legacy platform.
+                  </p>
+                  <p class="timeline-status" id="shutdown-status"></p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-contact">
+          <div class="section-shell case-contact-inner">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-dot"></span> Leading a complex modernization?</p>
+              <h2>Bring the hard problem.<br><em>We'll find the way through.</em></h2>
+            </div>
+            <a class="button button-primary view-link-contact" href="#contact">
+              Talk with Matthew <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <!-- ===================================================== -->
+      <!-- Article: Homeschooling Web Design                     -->
+      <!-- ===================================================== -->
+      <div class="view" id="homeschooling-web-design">
+        <article class="article-shell">
+          <header class="article-header">
+            <a class="article-back-link view-link-home" href="#articles"><span aria-hidden="true">←</span> All articles</a>
+            <p class="eyebrow" id="article-eyebrow"><span class="eyebrow-dot"></span> Computer science</p>
+            <h1 id="article-title">Homeschooling Web Design: <em>No Experience Needed</em></h1>
+            <p class="article-deck" id="article-deck">Website Development: The Perfect Introduction to Technology</p>
+            <div class="article-byline">
+              <span>By Matthew Hunt</span>
+              <time datetime="2025-07-30">Originally published July 30, 2025</time>
+              <span id="article-summary"></span>
+            </div>
+            <p class="article-source">
+              First published on <a href="https://homeschoolconnections.com/homeschooling-web-design/" target="_blank" rel="noopener noreferrer">Homeschool Connections <span aria-hidden="true">↗</span></a>
+            </p>
+            <p class="article-post-info" id="post-info"></p>
+          </header>
+
+          <nav class="article-toc" aria-labelledby="article-toc-title">
+            <p class="eyebrow" id="article-toc-title"><span class="eyebrow-dot"></span> In this article</p>
+            <ul id="article-toc"></ul>
+          </nav>
+
+          <div class="article-content">
+            <h2 id="section-1">From Desktop Apps to Web Apps: How the Digital World Has Changed</h2>
+            <p>
+              Remember, not so long ago, when you had to install software for everything? QuickBooks
+              came in a box with a CD. Microsoft Word required installation. Banking meant driving
+              to the bank.
+            </p>
+            <p>
+              Today? QuickBooks Online is accessed through the internet. Microsoft Office, though
+              still a slew of desktop applications, is moving towards the web-based Office 365.
+              You can do most of your banking and even deposit a check in your web browser.
+            </p>
+            <p>
+              The shift from desktop applications to web applications has been a significant
+              technological change over the past three decades. According to Stack Overflow's annual
+              Developer Survey, web development languages now consistently rank as the most popular
+              programming languages year after year. JavaScript, HTML, and CSS have dominated the
+              top spots, with JavaScript being the most commonly used programming language for over
+              a decade running.
+            </p>
+            <p>
+              This isn't just a tech trend. It's a fundamental shift in how we interact with
+              technology daily. And it's precisely why web development can be such a valuable skill
+              for your homeschool student who is interested in the field of technology.
+            </p>
+
+            <h2 id="section-2">Why Start with Web Development?</h2>
+            <h3>No Special Tools Required</h3>
+            <p>
+              Unlike other programming disciplines that require special software, compilers, or
+              complex development environments, web development needs just two things, which you
+              already have on your computer:
+            </p>
+            <ul>
+              <li>A simple text editor (like Notepad)</li>
+              <li>A web browser (Chrome, Edge, Firefox)</li>
+            </ul>
+            <p>
+              That's it. Your homeschooler can start creating their first web page within minutes,
+              with 0 hours of setup and installation required.
+            </p>
+            <h3>Quick Wins Keep Students Going</h3>
+            <p>
+              When students type a few lines of HTML, save the file, and open it in a web browser,
+              they see their creation come to life immediately. Even better, web browsers are
+              remarkably forgiving; if you forget a closing tag or make a small syntax error, the
+              page still displays something rather than showing an error message or refusing to
+              compile. This forgiving environment combined with instant visual feedback keeps
+              students engaged and excited about learning, crucial for maintaining momentum in any
+              homeschool subject.
+            </p>
+            <h3>Real-World Application</h3>
+            <p>
+              Every business needs a website. Every organization wants an online presence. By
+              learning web development, your homeschooler isn't just learning to code, they're
+              gaining skills they can use immediately to:
+            </p>
+            <ul id="ideas-list">
+              <li>
+                Create a website for the family business
+              </li>
+              <li>
+                Build an online presence for their parish youth group
+              </li>
+              <li>
+                Design a blog to share their faith journey (like Blessed Carlo Acutis!)
+              </li>
+              <li>Develop web applications that solve real problems</li>
+            </ul>
+
+            <h2 id="section-3">What Exactly Are HTML, CSS, and JavaScript?</h2>
+            <p>
+              Let me demystify these terms using something you already know: Microsoft Word
+              documents and PowerPoint slides.
+            </p>
+            <p>
+              <strong>HTML (HyperText Markup Language)</strong> is like the structure and content of
+              a Word document. Just as you use headings, paragraphs, bulleted lists, and insert images
+              in Word, HTML provides these same structural elements for web pages. It tells the
+              browser “this is a heading,” “this is a paragraph,” “this is a list.”
+            </p>
+            <p>
+              <strong>CSS (Cascading Style Sheets)</strong> is like the formatting and styling in
+              Word. You know how you can change fonts, colors, spacing, and alignment in Word? CSS
+              does the same for web pages. It controls how everything looks: the colors, fonts,
+              layouts, and even animations. If HTML is your document's content, CSS is all the
+              formatting that makes it visually appealing.
+            </p>
+            <p>
+              <strong>JavaScript</strong> is like the animations and transitions in PowerPoint. It
+              adds interactivity and makes things happen. You know how in PowerPoint you can make
+              text fly in, have slides transition with effects, or make things happen when you click?
+              JavaScript does the same for web pages. It can respond to clicks, validate information,
+              create animations, and update content without reloading the page. This is actual
+              programming, but students typically learn HTML and CSS first before tackling JavaScript.
+            </p>
+            <p>
+              Worried about the math and complex logic involved in programming? I have good news for
+              you: HTML and CSS require no math skills and no previous programming experience.
+              JavaScript does involve more traditional programming concepts, but by the time students
+              reach it, they'll have built confidence from learning HTML and CSS.
+            </p>
+
+            <h2 id="section-4">Getting Started: Your Path Forward</h2>
+            <p>
+              Ready to take the first step? Homeschool Connections offers beginner-friendly courses
+              specifically designed for Catholic homeschool students:
+            </p>
+            <h3>For Web Development:</h3>
+            <ul>
+              <li>
+                <a href="https://caravel.homeschoolconnections.com/catalog/1955789973" target="_blank" rel="noopener noreferrer"><em>Introduction to Front-End Web Development - HTML</em></a>:
+                This Fall 2025 LIVE course teaches the fundamentals of HTML, perfect for absolute
+                beginners in 8th-12th grade. (Available through
+                <a href="https://homeschoolconnections.com/unlimited-access/" target="_blank" rel="noopener noreferrer">Unlimited Access</a>
+                Spring 2026 and beyond as a recorded, self-paced course.)
+              </li>
+              <li>
+                <a href="https://caravel.homeschoolconnections.com/catalog/754481402" target="_blank" rel="noopener noreferrer"><em>Introduction to Front-End Web Development - CSS</em></a>:
+                This Spring 2026 LIVE course teaches the visual design elements needed to make
+                websites look modern and professional. (Available through
+                <a href="https://homeschoolconnections.com/unlimited-access/" target="_blank" rel="noopener noreferrer">Unlimited Access</a>
+                Summer 2026 and beyond as a recorded, self-paced course.)
+              </li>
+              <li><em>Introduction to Front-End Web Development: JavaScript</em> - Coming soon!</li>
+            </ul>
+            <p>
+              Note that all three courses can be taken independently of one another and that there
+              are no prerequisites.
+            </p>
+            <h3>For Other Programming Paths:</h3>
+            <p>
+              It's important to note that while web development is an excellent starting point,
+              desktop application development remains vital in many industries and use cases. If your
+              homeschooler shows interest in other types of programming, Homeschool Connections also
+              offers courses such as:
+            </p>
+            <ul>
+              <li>
+                <a href="https://caravel.homeschoolconnections.com/catalog/table?tableSearch=&amp;tableFilters[enforce_shop_start_end][isActive]=false&amp;tableFilters[registrable][isActive]=false&amp;tableFilters[visible][isActive]=false&amp;tableFilters[instructors][value]=238&amp;tableFilters[show_instructor_access][isActive]=false" target="_blank" rel="noopener noreferrer"><em>Coding with Minecraft</em> taught by Dan Goddu</a>
+                - A fun, game-based introduction to programming concepts
+              </li>
+              <li>
+                <a href="https://caravel.homeschoolconnections.com/catalog/table?tableSearch=&amp;tableFilters[enforce_shop_start_end][isActive]=false&amp;tableFilters[registrable][isActive]=false&amp;tableFilters[visible][isActive]=false&amp;tableFilters[instructors][value]=13622&amp;tableFilters[show_instructor_access][isActive]=false" target="_blank" rel="noopener noreferrer"><em>Computer Programming 101</em> taught by John Zwick</a>
+                - A comprehensive introduction to traditional programming
+              </li>
+            </ul>
+            <p>
+              Each path has its merits, and starting with any of these courses will give your
+              homeschooler a strong foundation in software development.
+            </p>
+            <p>
+              You don't need to be a tech expert to support your homeschooler in learning web
+              development. The beauty of these
+              <a href="https://homeschoolconnections.com/" target="_blank" rel="noopener noreferrer">Homeschool Connections</a>
+              courses is that experienced instructors guide your student step-by-step. Your role?
+              Simply encourage their
+              <a href="https://homeschoolconnections.com/enhancing-intelligence-homeschool/" target="_blank" rel="noopener noreferrer">curiosity</a>
+              and celebrate their creations, whether it's their first “Hello, World!” webpage or a
+              full website for your family's favorite saint.
+            </p>
+            <p>
+              Technology doesn't have to be intimidating. Web development, in particular, offers a
+              gentle, visual, and immediately rewarding introduction to the world of programming.
+              With just a computer, a browser, and a willingness to learn, your homeschooler can
+              begin a journey that might lead to a fulfilling career, a valuable life skill, or even
+              a way to serve God's Kingdom in the digital age.
+            </p>
+            <p>
+              What are your thoughts on this topic? Join me and other homeschooling parents in the
+              <a href="https://www.facebook.com/groups/41373508625" target="_blank" rel="noopener noreferrer">Homeschool Connections Facebook Group</a>
+              or in the
+              <a href="https://community.homeschoolconnections.com/feed?swcfpc=1" target="_blank" rel="noopener noreferrer">HSC Community</a>
+              to continue the conversation.
+            </p>
+
+          </div>
+
+          <footer class="article-footer">
+            <a class="text-link view-link-home" href="#articles"><span aria-hidden="true">←</span> Back to all articles</a>
+            <button class="text-link share-button" id="share-article" type="button">Share on LinkedIn <span aria-hidden="true">↗</span></button>
+            <a class="text-link view-link-contact" href="#contact">Start a conversation <span aria-hidden="true">↗</span></a>
+          </footer>
+        </article>
+      </div>
+
+      <!-- ===================================================== -->
+      <!-- Contact                                               -->
+      <!-- ===================================================== -->
+      <div class="view" id="contact">
+        <section class="contact-page section-shell" aria-labelledby="contact-page-title">
+          <a class="article-back-link view-link-home" href="#home"><span aria-hidden="true">←</span> Home</a>
+          <p class="eyebrow"><span class="eyebrow-dot"></span> <span id="contact-day">The first step is simple</span></p>
+          <div class="contact-page-grid">
+            <div class="contact-page-copy">
+              <h1 id="contact-page-title">A good partnership starts <em>with a conversation.</em></h1>
+              <p>Bring the question, the constraint, or the half-formed idea. We can start there.</p>
+              <p class="contact-page-email">
+                Prefer email?
+                <a class="email-address" id="contact-email" href="mailto:matt@principledsoftware.net">matt@principledsoftware.net</a>
+              </p>
+            </div>
+
+            <form class="contact-form" action="#" method="POST" novalidate>
+              <div class="form-row">
+                <label class="form-field">
+                  <span>First name</span>
+                  <input id="first" type="text" name="first" maxlength="100" autocomplete="given-name">
+                </label>
+                <label class="form-field">
+                  <span>Last name</span>
+                  <input id="last" type="text" name="last" maxlength="100" autocomplete="family-name">
+                </label>
+              </div>
+              <label class="form-field">
+                <span>Email</span>
+                <input id="email" type="email" name="email" maxlength="100" autocomplete="email">
+              </label>
+              <label class="form-field">
+                <span>Message</span>
+                <textarea id="message" name="comments" rows="5" maxlength="500" placeholder="What are you working on?"></textarea>
+              </label>
+              <fieldset class="form-choices">
+                <legend>Which best describes you?</legend>
+                <label><input type="radio" name="type" value="client" checked> Client</label>
+                <label><input type="radio" name="type" value="prospect"> Prospect</label>
+                <label><input type="radio" name="type" value="student"> Student</label>
+                <label><input type="radio" name="type" value="other"> Other</label>
+              </fieldset>
+              <button class="button button-primary" id="send" type="submit">Send message <span aria-hidden="true">↗</span></button>
+              <p class="form-errors" id="error" aria-live="polite"></p>
+            </form>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-shell footer-inner">
+        <a class="brand footer-brand view-link-home" href="#home" aria-label="Principled Software Solutions home">
+          <span class="brand-mark" id="brand-mark-footer" aria-hidden="true">PSS</span>
+          <span class="brand-name">Principled <span>Software Solutions</span></span>
+        </a>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> New Haven, Indiana</p>
+        <div class="footer-social" aria-label="Matthew Hunt online">
+          <a href="https://github.com/huntmj01" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/matthew-j-hunt/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+        <span class="copyright">© <span id="current-year">2026</span> Principled Software Solutions, LLC</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
